@@ -8,30 +8,34 @@
   </head>
   <body>
     <div class="container">
-      <h2>Cadastro de Cliente</h2>
+      <h1>Cadastro de Clientes</h1>
 
-      <form id="formCliente">
-        <div class="campo">
-          <label for="nome">Nome Completo</label>
-          <input type="text" id="nome" required />
-        </div>
+      <label>Nome</label>
+      <input type="text" id="nome" />
 
-        <div class="campo">
-          <label for="telefone">Telefone</label>
-          <input type="tel" id="telefone" required />
-        </div>
+      <label>Telefone</label>
+      <input type="text" id="telefone" />
 
-        <div class="campo">
-          <label for="email">E-mail</label>
-          <input type="email" id="email" required />
-        </div>
+      <label>E-mail</label>
+      <input type="email" id="email" />
 
-        <button type="submit">Cadastrar</button>
-      </form>
+      <button onclick="cadastrarCliente()">Cadastrar</button>
 
-      <p id="mensagem"></p>
+      <hr />
+
+      <table id="tabela_clientes">
+        <thead>
+          <tr>
+            <th>Nome</th>
+            <th>Telefone</th>
+            <th>E-mail</th>
+          </tr>
+        </thead>
+
+        <tbody></tbody>
+      </table>
     </div>
 
-    <script src="cadastro.js"></script>
+    <script src="clientes.js"></script>
   </body>
 </html>

@@ -3,53 +3,53 @@
   <head>
     <meta charset="UTF-8" />
     <title>Agendamento</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <h1>Agendamento de Quadras</h1>
+    <div class="container">
+      <h1>Agendamento de Quadras</h1>
 
-    <label>Data Início</label><br />
-    <input type="datetime-local" id="dataInicio" /><br /><br />
+      <label>Data Início</label>
+      <input type="datetime-local" id="dataInicio" />
 
-    <label>Data Final</label><br />
-    <input type="datetime-local" id="dataFinal" /><br /><br />
+      <label>Data Final</label>
+      <input type="datetime-local" id="dataFinal" />
 
-    <label>Cliente</label><br />
-    <input type="text" id="cliente" /><br /><br />
+      <label>Cliente</label>
+      <input type="text" id="cliente" />
 
-    <label>Quadra</label><br />
-    <input type="text" id="quadra" /><br /><br />
+      <label>Quadra</label>
+      <input type="text" id="quadra" />
 
-    <label>Valor</label><br />
-    <input type="number" id="valor" /><br /><br />
+      <label>Valor</label>
+      <input type="number" id="valor" />
 
-    <label>Status do Pagamento</label><br />
-    <select id="status">
-      <option>Pendente</option>
-      <option>Pago</option>
-    </select>
+      <label>Status do Pagamento</label>
+      <select id="status">
+        <option>Pendente</option>
+        <option>Pago</option>
+      </select>
 
-    <br /><br />
+      <button onclick="cadastrarAgendamento()">Agendar</button>
 
-    <button onclick="cadastrarAgendamento()">Agendar</button>
+      <hr />
 
-    <hr />
+      <table id="tabela_agendamentos">
+        <thead>
+          <tr>
+            <th>Data Início</th>
+            <th>Data Final</th>
+            <th>Cliente</th>
+            <th>Quadra</th>
+            <th>Valor</th>
+            <th>Status</th>
+          </tr>
+        </thead>
 
-    <table id="tabela_agendamentos" border="1">
-      <thead>
-        <tr>
-          <th>Data Início</th>
-          <th>Data Final</th>
-          <th>Cliente</th>
-          <th>Quadra</th>
-          <th>Valor</th>
-          <th>Status</th>
-        </tr>
-      </thead>
+        <tbody></tbody>
+      </table>
+    </div>
 
-      <tbody></tbody>
-    </table>
-
-    <script src="js/agendamento.js"></script>
+    <script src="agendamento.js"></script>
   </body>
 </html>
